@@ -1,0 +1,21 @@
+# Private original invoice documents
+test-evidence/all original files/
+
+# Backend secrets and virtual environment
+backend/.env
+backend/.venv/
+
+# Frontend dependencies and build files
+frontend/node_modules/
+frontend/dist/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local database
+backend/invoiceiq.db
+
+# Local invoice test documents
+backend/test_invoices/
