@@ -454,11 +454,13 @@ AI-generated extraction results were checked against the original invoice docume
 
 
 
-\## Demo: <link to a 3–5 minute video>
+## Demo: InvoiceIQ Project Demonstration
 
+Watch the 4–5 minute project demonstration:
 
+[**Watch InvoiceIQ Demo Video**](https://drive.google.com/file/d/1rsxtq0TuxQ5X049WcNgxYorKO3ETagmO/view?usp=drive_link)
 
-Demo video link will be added after recording the final application walkthrough.
+The demonstration covers invoice upload, AI-powered data extraction, financial validation, duplicate detection, human currency verification, and invoice review.
 
 
 
